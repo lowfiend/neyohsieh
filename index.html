@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LHB1KSRFNZ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LHB1KSRFNZ');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>謝安智 Neyo | 資深軟體工程師 & 技術實務推動者</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #f8fafc; color: #334155; line-height: 1.8; }
+        h1, h2, h3, h4 { letter-spacing: -0.02em; }
+        .timeline-container { border-left: 2px solid #e2e8f0; margin-left: 1.5rem; padding-left: 2.5rem; }
+        .timeline-node { 
+            position: absolute; left: -3.15rem; width: 20px; height: 20px; 
+            border-radius: 50%; background-color: #3b82f6; border: 4px solid #f8fafc;
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+        }
+        .nav-link.active { color: #2563eb; position: relative; }
+        .nav-link.active::after {
+            content: ''; position: absolute; bottom: -4px; left: 0; width: 100%; height: 2px;
+            background-color: #2563eb; border-radius: 2px;
+        }
+        .hover-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .hover-card:hover { transform: translateY(-4px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05); }
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-100 text-slate-600 font-normal">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-white/80 backdrop-blur-md border-b border-slate-100 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black text-slate-900 tracking-tighter">謝安智 NEYO</div>
+            <nav id="main-nav" class="hidden md:flex gap-10 text-sm font-bold text-slate-500">
+                <a href="#about" class="nav-link hover:text-blue-600 transition-colors">關於我</a>
+                <a href="#skills" class="nav-link hover:text-blue-600 transition-colors">專業技術</a>
+                <a href="#experience" class="nav-link hover:text-blue-600 transition-colors">職涯歷程</a>
+                <a href="#portfolio" class="nav-link hover:text-blue-600 transition-colors">作品集</a>
+            </nav>
+            <a href="mailto:loverfiend@gmail.com" class="px-6 py-2.5 bg-blue-600 text-white text-sm font-bold rounded-full hover:bg-blue-700 transition-all shadow-md">聯繫我</a>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pt-40 pb-24">
+        
+        <!-- Hero Section -->
+        <section id="about" class="mb-32">
+            <div class="max-w-3xl">
+                <h1 class="text-5xl md:text-6xl font-black text-slate-900 mb-8 leading-[1.15]">您好，我是謝安智 Neyo。</h1>
+                <p class="text-xl md:text-2xl text-slate-500 font-medium leading-relaxed mb-10">
+                    累積十年開發底蘊，我專注於從複雜的技術需求中，理出清爽的邏輯。<br><br>
+                    面對 AI 生產力革命，我實踐將「架構智慧」與「AI 工具鏈」深度結合 ——<br>
+                    透過精準的需求拆解，實現從想法到部署的自動化管線。<br><br>
+                    我致力於透過技術決策解決實際痛點，提供具備安全性、且具擴展性的全端方案。
+                </p>
+                <div class="flex flex-wrap gap-4 mb-10">
+                    <div class="flex items-center gap-2 px-5 py-2.5 bg-white text-blue-700 text-xs font-black rounded-full border border-blue-100 shadow-sm">
+                        <i data-lucide="award" class="w-4 h-4"></i> 2019 GOOGLE 官方認證 AAD
+                    </div>
+                    <div class="flex items-center gap-2 px-5 py-2.5 bg-white text-slate-700 text-xs font-black rounded-full border border-slate-200 shadow-sm">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-slate-400"></i> MAS L2 資安認證實務
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Stack -->
+        <section id="skills" class="mb-40">
+            <h2 class="text-3xl font-black text-slate-900 mb-16 flex items-center gap-4">
+                <span class="w-12 h-1 bg-blue-600 rounded-full"></span> 專業技術實務
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Android -->
+                <div class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm hover-card">
+                    <div class="flex items-center gap-5 mb-8">
+                        <div class="p-4 bg-blue-50 text-blue-600 rounded-2xl"><i data-lucide="smartphone" class="w-7 h-7"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-800">Android 行動端開發</h3>
+                    </div>
+                    <ul class="space-y-4 text-base text-slate-600 font-medium">
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-1"></i> <span>熟悉 <strong>Kotlin / Java / JNI (C++)</strong> 開發環境</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-1"></i> <span>應用 <strong>Jetpack Compose</strong> 於現代化介面開發</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-1"></i> <span>具備大型專案 <strong>模組化 (Modularization)</strong> 與組件化實務</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-1"></i> <span>負責多起專案通過 <strong>MAS L2</strong> 資安標章認證</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-1"></i> <span>處理 <strong>ANR 優化</strong>、記憶體洩漏分析與性能調優</span></li>
+                    </ul>
+                </div>
+                <!-- DevOps -->
+                <div class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm hover-card">
+                    <div class="flex items-center gap-5 mb-8">
+                        <div class="p-4 bg-indigo-50 text-indigo-600 rounded-2xl"><i data-lucide="terminal" class="w-7 h-7"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-800">自動化建置與維運</h3>
+                    </div>
+                    <ul class="space-y-4 text-base text-slate-600 font-medium">
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-500 shrink-0 mt-1"></i> <span>熟悉 <strong>Fastlane</strong> 整合 Jenkins / GitLab CI 管線</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-500 shrink-0 mt-1"></i> <span>具備 <strong>Docker / K8s (GKE)</strong> 部署與基礎維運經驗</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-500 shrink-0 mt-1"></i> <span>應用 Jira Workflow 進行自動化勾稽與工時管理</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-500 shrink-0 mt-1"></i> <span>配合 <strong>MobSF / Fortify</strong> 掃描環境落實資安檢核</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-500 shrink-0 mt-1"></i> <span>規劃 <strong>MinIO (S3)</strong> 方案以託管企業開發資產</span></li>
+                    </ul>
+                </div>
+                <!-- Full-Stack -->
+                <div class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm hover-card">
+                    <div class="flex items-center gap-5 mb-8">
+                        <div class="p-4 bg-purple-50 text-purple-600 rounded-2xl"><i data-lucide="zap" class="w-7 h-7"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-800">全端開發與 AI 協作</h3>
+                    </div>
+                    <ul class="space-y-4 text-base text-slate-600 font-medium">
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-1"></i> <span>應用 AI 工具輔助 <strong>SDD (規格驅動開發)</strong> 體踐</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-1"></i> <span>具備 <strong>.NET Core (3.1/6/8)</strong> 與 Python Flask 開發經驗</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-1"></i> <span>熟悉 <strong>React / Angular</strong> 於產品前端之模組化規劃</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-1"></i> <span>具備 <strong>Airflow 爬蟲管理</strong> 與大規模數據處理實務</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-1"></i> <span>熟練 PostgreSQL、MS SQL、MySQL 資料庫操作</span></li>
+                    </ul>
+                </div>
+                <!-- Leadership -->
+                <div class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm hover-card">
+                    <div class="flex items-center gap-5 mb-8">
+                        <div class="p-4 bg-amber-50 text-amber-600 rounded-2xl"><i data-lucide="users" class="w-7 h-7"></i></div>
+                        <h3 class="text-2xl font-bold text-slate-800">團隊協作與領導</h3>
+                    </div>
+                    <ul class="space-y-4 text-base text-slate-600 font-medium">
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500 shrink-0 mt-1"></i> <span>帶領 <strong>20 人規模團隊</strong> 進行人力調度與進度控管</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500 shrink-0 mt-1"></i> <span>建立 Gitlab 與 Jira 之工程自動化勾稽與通知機制</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500 shrink-0 mt-1"></i> <span>制定 <strong>Figma 命名規範</strong> 並開發自動化資源轉錄腳本</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500 shrink-0 mt-1"></i> <span>負責團隊 <strong>Code Review</strong> 規範訂立與技術培訓</span></li>
+                        <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500 shrink-0 mt-1"></i> <span>具備與執行長、副總盤點人力狀況之管理實務</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="mb-40">
+            <h2 class="text-3xl font-black text-slate-900 mb-20 flex items-center gap-4">
+                <span class="w-12 h-1 bg-blue-600 rounded-full"></span> 職涯歷程
+            </h2>
+            
+            <div class="timeline-container relative text-slate-700">
+                
+                <!-- Job 1 -->
+                <div class="relative mb-24">
+                    <div class="timeline-node"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-4">
+                        <h3 class="text-2xl font-black text-slate-800">後端副理</h3>
+                        <span class="text-sm font-bold text-blue-600 bg-blue-50/50 px-4 py-1 rounded-full">2025.04 ~ 2025.09</span>
+                    </div>
+                    <p class="text-lg text-slate-500 font-bold mb-10">坤侑科技股份有限公司</p>
+                    
+                    <div class="grid grid-cols-1 gap-12 text-base">
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-blue-600 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">團隊領導與資源調度</h4></div>
+                            <ul class="space-y-4 leading-relaxed text-slate-600">
+                                <li class="pl-6 border-l-2 border-slate-100">帶領後端 <strong>3 個主任、2 個組長、15 個組員</strong>，直接對執行長、副總負責。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">負責全組人力盤點與協調，動態支援緊急專案，達成 100% 成功驗收。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">建立 <strong>Jira 每週工時稽核看板</strong>，有效優化人力分配並確保進度。</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-indigo-600 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">落地環境自動化方案</h4></div>
+                            <ul class="space-y-4 leading-relaxed text-slate-600">
+                                <li class="pl-6 border-l-2 border-slate-100">針對斷網環境，開發 <strong>Python 中繼程式</strong> 實現 Gitlab 與 Jira 自動化勾稽。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">建立 <strong>Teams MR 自動通知</strong> 機制，顯著降低技術人員溝通成本。</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-purple-600 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">數據維運與爬蟲修復</h4></div>
+                            <ul class="space-y-4 leading-relaxed text-slate-600">
+                                <li class="pl-6 border-l-2 border-slate-100">透過 Airflow 監控爬蟲服務，解決 Facebook 帳號被檢測鎖定等技術危機。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">兩天內完成 <strong>80 幾萬筆 Mongodb 數據遷移</strong>；修復 API 改版。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="relative mb-24">
+                    <div class="timeline-node"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-4">
+                        <h3 class="text-2xl font-black text-slate-800">Senior Android 開發工程師 & APP TEAM 小組長</h3>
+                        <span class="text-sm font-bold text-blue-600 bg-blue-50/50 px-4 py-1 rounded-full">2022.05 ~ 2025.04</span>
+                    </div>
+                    <p class="text-lg text-slate-500 font-bold mb-10">坤侑科技股份有限公司</p>
+                    
+                    <div class="grid grid-cols-1 gap-12 text-base text-slate-600">
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-blue-600 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">Jira 工程管理重構</h4></div>
+                            <ul class="space-y-4 leading-relaxed">
+                                <li class="pl-6 border-l-2 border-slate-100">建立完整 Issue Workflow：<strong>backlog, prepared, wip, failed, qa, qaip, done, closed</strong>。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">導入 <strong>Due Date 與預計/實際工時</strong> 強制填寫機制，提升管控精準度。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">開立內部 Atlassian Jira 產品課程，統一團隊開發與驗收規範。</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-indigo-600 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">CI/CD 與雲端部署實務</h4></div>
+                            <ul class="space-y-4 leading-relaxed">
+                                <li class="pl-6 border-l-2 border-slate-100">建立 <strong>Jenkins / Gitlab Runner + Harbor</strong> 全自動化體系；解決 GKE Ingress 與 IPv6。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">修正 DockerFile root user 執行議題，通過 Fortify 資安掃描。</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-slate-800 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">Android 核心開發與資安</h4></div>
+                            <ul class="space-y-4 leading-relaxed">
+                                <li class="pl-6 border-l-2 border-slate-100">通過 <strong>MAS L2 (V3.2)</strong> 標章；使用 IDA 檢查 JNI SO 檔安全性；實作 SSL Pinning。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">規劃 SQLite FTS3 查找；運用 <strong>MotionLayout</strong> 打造動態介面。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">使用開源 <strong>LinPhone</strong> 實作 P2P 視訊；撰寫 Unit Test (Jacoco)。</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-amber-600 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">設計協作與工具開發</h4></div>
+                            <ul class="space-y-4 leading-relaxed">
+                                <li class="pl-6 border-l-2 border-slate-100">開發 <strong>Python 腳本</strong> 解析 Figma 資源；協助增修 iOS 功能 (SwiftUI/UIKit)。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="relative mb-24">
+                    <div class="timeline-node"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-4">
+                        <h3 class="text-2xl font-black text-slate-800">前端工程師組長 (React)</h3>
+                        <span class="text-sm font-bold text-blue-600 bg-blue-50/50 px-4 py-1 rounded-full">2021.10 ~ 2022.04</span>
+                    </div>
+                    <p class="text-lg text-slate-500 font-bold mb-10">威許移動股份有限公司</p>
+                    <div class="grid grid-cols-1 gap-12 text-base text-slate-600">
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-blue-600 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">工程化實踐與敏捷開發</h4></div>
+                            <ul class="space-y-4 leading-relaxed">
+                                <li class="pl-6 border-l-2 border-slate-100"><strong>MMRM 產品模組化</strong>；導入 Airbnb ESlint, Tailwind 與 Redux。</li>
+                                <li class="pl-6 border-l-2 border-slate-100"><strong>自動化工具鏈</strong>：導入 <strong>Husky</strong>, lint-staged 與 Babel 打包優化；建立 CI/CD。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">擔任 Scrum Master 角色，帶領團隊進行 Planning 與工時預估。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 4 -->
+                <div class="relative mb-24">
+                    <div class="timeline-node"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-4">
+                        <h3 class="text-2xl font-black text-slate-800">Senior Android 開發工程師</h3>
+                        <span class="text-sm font-bold text-blue-600 bg-blue-50/50 px-4 py-1 rounded-full">2017.03 ~ 2021.09</span>
+                    </div>
+                    <p class="text-lg text-slate-500 font-bold mb-10">威許移動股份有限公司</p>
+                    <div class="grid grid-cols-1 gap-12 text-base text-slate-600">
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-blue-600 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">產品架構與品牌維運</h4></div>
+                            <ul class="space-y-4 leading-relaxed">
+                                <li class="pl-6 border-l-2 border-slate-100">導入 <strong>ARouter</strong> 跳轉機制；維運 40+ 品牌 App (麥當勞, 屈臣氏, 家樂福, 王品等)。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">管理 85度C, cama, WowPrime, MOS, 萊爾富等多款零售與餐飲應用。</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-slate-800 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">工具開發與自主研究</h4></div>
+                            <ul class="space-y-4 leading-relaxed">
+                                <li class="pl-6 border-l-2 border-slate-100">建置 <strong>Common Kit & Network Kit</strong>；改寫 GsonFormat 補齊 Null 比對。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">深入實踐 Paging, MVVM, Unit/UI Test, DAO 與 Gradle AAR 自動化打包。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 5 -->
+                <div class="relative mb-24">
+                    <div class="timeline-node bg-slate-300"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-4">
+                        <h3 class="text-xl font-black text-slate-800">研發工程師</h3>
+                        <span class="text-sm font-bold text-slate-400 bg-slate-100 px-4 py-1 rounded-full">2015.03 ~ 2017.02</span>
+                    </div>
+                    <p class="text-lg text-slate-500 font-bold mb-10">數位行動科技股份有限公司</p>
+                    <div class="grid grid-cols-1 gap-12 text-base text-slate-600">
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-blue-600 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">技術突破與開源修復</h4></div>
+                            <ul class="space-y-4 leading-relaxed">
+                                <li class="pl-6 border-l-2 border-slate-100">整合 <strong>MuPDF</strong> 與 NDK 解決 PDF 渲染內存溢出；實作斷點續傳。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">修正 <strong>JsonObjectRequestImpl</strong> 開源框架缺陷；系統遷移至 <strong>Retrofit + RxJava</strong>。</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2 mb-5"><span class="w-1.5 h-5 bg-amber-600 rounded-full"></span><h4 class="text-sm font-bold text-slate-800 uppercase tracking-wide">業務影響與金流整合</h4></div>
+                            <ul class="space-y-4 leading-relaxed">
+                                <li class="pl-6 border-l-2 border-slate-100">架接金流 <strong>提升 70% 營收</strong>；票務專案 <strong>提升 200% 購買率</strong>。</li>
+                                <li class="pl-6 border-l-2 border-slate-100">開發 WordPress Plugin 實現廠商審核、簡訊架接與數據通訊。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Early -->
+                <div class="relative mb-8">
+                    <div class="timeline-node bg-slate-200"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-6">
+                        <h3 class="text-lg font-black text-slate-700">早期技術探索與實踐</h3>
+                        <span class="text-xs font-bold text-slate-400">2013 - 2015</span>
+                    </div>
+                    <div class="bg-white/50 p-10 rounded-3xl border border-slate-100 space-y-5 text-sm leading-relaxed text-slate-600">
+                        <p class="pl-6 border-l-2 border-slate-200">• <strong>霸味薑母鴨內湖旗艦店</strong>：撰寫 RWD 官網，達成 <strong>SEO 排名第 2</strong> 並提升知名度。</p>
+                        <p class="pl-6 border-l-2 border-slate-200">• <strong>同星科技</strong>：研發 Android Open Accessory 搭配 <strong>Arduino</strong> 硬體進行資料傳輸測試。</p>
+                        <p class="pl-6 border-l-2 border-slate-200">• <strong>慈濟科技大學</strong>：實作 C# RFID 紀錄、PHP/MySQL 串接並開發簡介 App。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="mb-40">
+            <h2 class="text-3xl font-black text-slate-900 mb-16 flex items-center gap-4">
+                <span class="w-12 h-1 bg-blue-600 rounded-full"></span> 作品集與品牌牆
+            </h2>
+            
+            <!-- High-Impact Featured Section (VeloWall Cinema Layout) -->
+            <div class="mb-12">
+                <!-- VeloWall: Cinema Card -->
+                <div class="group bg-white rounded-[2.5rem] border border-slate-100 shadow-sm hover-card overflow-hidden">
+                    <div class="flex flex-col lg:flex-row">
+                        <!-- Left Side: Cinematic Video (Larger Area) -->
+                        <div class="lg:w-3/5 relative bg-slate-900 aspect-video overflow-hidden">
+                            <video class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-700" autoplay muted loop playsinline>
+                                <source src="assets/velowall-promo.mp4" type="video/mp4">
+                            </video>
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-slate-900/20"></div>
+                            <div class="absolute top-8 left-8">
+                                <div class="inline-flex items-center gap-3 px-4 py-2 bg-blue-600 text-white rounded-full shadow-2xl">
+                                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                                    <span class="text-[11px] font-black uppercase tracking-[0.2em]">Featured Project</span>
+                                </div>
+                            </div>
+                            <div class="absolute bottom-8 right-8 bg-black/40 backdrop-blur-xl px-4 py-2 rounded-full border border-white/10 text-[10px] font-bold text-white tracking-wider">
+                                REMOTION ANIMATION ENGINE
+                            </div>
+                        </div>
+                        
+                        <!-- Right Side: Deep Tech Story -->
+                        <div class="lg:w-2/5 p-12 flex flex-col justify-center">
+                            <div class="flex items-center justify-between mb-8">
+                                <h3 class="text-3xl font-black text-slate-900 tracking-tighter">VeloWall 即映桌布</h3>
+                                <a href="https://play.google.com/store/apps/details?id=tw.com.velowall" target="_blank" class="p-4 bg-blue-50 text-blue-600 hover:bg-blue-600 hover:text-white rounded-full transition-all duration-300 shadow-sm">
+                                    <i data-lucide="arrow-up-right" class="w-6 h-6"></i>
+                                </a>
+                            </div>
+                            <p class="text-base text-slate-600 leading-relaxed mb-10">
+                                這是我的指標性開發實踐。專案全程採用 <strong>AI 協作開發流程</strong>：透過精確的規格拆解，引導 AI 工具 (Figma Make, Claude Code) 進行代碼實作與自動化驗證。<br><br>
+                                本專案順利通過 Google 官方嚴格的 <strong>12 人、持續 14 天</strong> 內部測試門檻。展示影片採用 <strong>Remotion (React)</strong> 程式化開發製作，展現了我在動效開發上的深度實踐。
+                            </p>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="px-4 py-1.5 bg-blue-50 text-blue-700 text-[10px] font-black rounded-lg uppercase tracking-widest border border-blue-100">Jetpack Compose</span>
+                                <span class="px-4 py-1.5 bg-slate-50 text-slate-500 text-[10px] font-black rounded-lg uppercase tracking-widest border border-slate-100">React Remotion</span>
+                                <span class="px-4 py-1.5 bg-slate-50 text-slate-500 text-[10px] font-black rounded-lg uppercase tracking-widest border border-slate-100">AI Orchestration</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Remaining Featured Grid (3 Items) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- WowPrime -->
+                <div class="group bg-white rounded-3xl p-10 border border-slate-100 shadow-sm hover-card flex flex-col h-full">
+                    <div class="w-14 h-14 bg-orange-50 text-orange-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-orange-600 group-hover:text-white transition-all duration-300">
+                        <i data-lucide="utensils" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-800 text-xl mb-4 flex items-center justify-between">
+                        王品瘋美食
+                        <a href="https://play.google.com/store/apps/details?id=com.wowprimeapp.app" target="_blank"><i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-300"></i></a>
+                    </h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-8 flex-grow">主導 MMRM 組件化架構規劃，支援 B2B 高度客製化需求與數百萬用戶維運。</p>
+                    <span class="text-[10px] font-black uppercase text-orange-600 bg-orange-50 px-3 py-1.5 rounded-lg w-fit tracking-widest">Modular Architecture</span>
+                </div>
+
+                <!-- McDonald's -->
+                <div class="group bg-white rounded-3xl p-10 border border-slate-100 shadow-sm hover-card flex flex-col h-full">
+                    <div class="w-14 h-14 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-red-600 group-hover:text-white transition-all duration-300">
+                        <i data-lucide="zap" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-800 text-xl mb-4 flex items-center justify-between">
+                        麥當勞報報
+                        <a href="https://play.google.com/store/apps/details?id=tw.com.mcddaily" target="_blank"><i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-300"></i></a>
+                    </h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-8 flex-grow">負責 JNI 加密與核心性能調優，解決長期的 Thread 卡死 (ANR) 技術債。</p>
+                    <span class="text-[10px] font-black uppercase text-red-600 bg-red-50 px-3 py-1.5 rounded-lg w-fit tracking-widest">JNI / Security</span>
+                </div>
+
+                <!-- Carrefour -->
+                <div class="group bg-white rounded-3xl p-10 border border-slate-100 shadow-sm hover-card flex flex-col h-full">
+                    <div class="w-14 h-14 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-indigo-600 group-hover:text-white transition-all duration-300">
+                        <i data-lucide="shopping-bag" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-800 text-xl mb-4 flex items-center justify-between">
+                        家樂福網購商城
+                        <a href="https://play.google.com/store/apps/details?id=com.carrefour.shoppingapp" target="_blank"><i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-300"></i></a>
+                    </h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-8 flex-grow">執行大型電商 App 穩定性強化與 SSL Pinning 全程安全傳輸機制。</p>
+                    <span class="text-[10px] font-black uppercase text-indigo-600 bg-indigo-50 px-3 py-1.5 rounded-lg w-fit tracking-widest">Enterprise Solution</span>
+                </div>
+            </div>
+
+            <!-- Brand Cloud -->
+            <div class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm">
+                <h3 class="text-xs font-black text-slate-400 uppercase tracking-widest mb-10 flex items-center gap-3">
+                    <i data-lucide="layers" class="w-4 h-4 text-blue-500"></i> 40+ 品牌專案實績全紀錄
+                </h3>
+                <div class="flex flex-wrap gap-3.5">
+                    <a href="https://play.google.com/store/apps/details?id=com.chientuapp.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">錢都日式涮涮鍋</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.greennsafe.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">永豐餘生技</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.hanlin.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">翰林國際</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.ifgmall.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">iFG 遠雄廣場</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.queenshop.ecapp" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">QUEEN SHOP</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.yksix.mos.mosorder" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">MOS Order</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.wowprime.hotpot12.ec" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">石二鍋</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.wishmobile.cafe85" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">85度C</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.cama.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">Cama café</a>
+                    <a href="https://play.google.com/store/apps/details?id=vrs.sfaa&hl=zh_TW" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">手語視訊轉譯</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.linkwish.citylink" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">CITYLINK</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.linkwish.dayungs" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">大苑子</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.everrich.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">昇恆昌 iRich</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.lakaffaapp.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">六角美食通</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.hty.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">新東陽</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.blackbridge.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">黑橋牌</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.miacucina.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">Dreamers Coffee</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.revecafe.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">黑浮國際餐飲</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.matthewschoice.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">馬修嚴選</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.mercuries.app" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">三商 i 美食卡</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.wishmobile.lichen" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">饗樂捷利</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.ait.tw&hl=zh_TW" target="_blank" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-600 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 transition-all cursor-pointer shadow-sm">AIT 書櫃</a>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">屈臣氏 (Android Pay)</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">誠品人</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">Hi-Life 萊爾富</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">勤美綠園道</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">霹靂國際布袋戲</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">暐順 6+Plaza</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">中興大學圓廳</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">禮客 LEECO</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">QUEEN SHOP</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">廣三 SOGO</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">洄瀾灣新天堂</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">燦坤 3C</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">大魯閣 MALL</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">AHLEI 飯店書櫃</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">中華獸醫師聯盟</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">莊淑旂養生法</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">李宜霖胃腸肝膽</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">寶華達 POSTA</span>
+                    <span class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-full text-sm font-bold text-slate-400 select-none">鴻翔國際電通</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="mb-40">
+            <h2 class="text-3xl font-black text-slate-900 mb-16 flex items-center gap-4">
+                <span class="w-12 h-1 bg-blue-600 rounded-full"></span> 教育程度與專業認證
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                <div class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm flex flex-col justify-center hover-card">
+                    <div class="flex items-center gap-4 mb-6 text-blue-600">
+                        <div class="p-3 bg-blue-50 rounded-xl"><i data-lucide="graduation-cap" class="w-6 h-6"></i></div>
+                        <span class="text-xs font-black uppercase text-slate-400 tracking-widest">學歷背景</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">慈濟學校財團法人慈濟科技大學</h3>
+                    <p class="text-slate-600 font-bold mb-1">資訊工程系 | 學士</p>
+                    <p class="text-slate-500 text-sm">2013 年 6 月 畢業</p>
+                </div>
+                <div class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm relative group overflow-hidden flex flex-col justify-center hover-card">
+                    <div class="flex items-center gap-4 mb-6 text-blue-600">
+                        <div class="p-3 bg-blue-50 rounded-xl"><i data-lucide="award" class="w-6 h-6"></i></div>
+                        <span class="text-xs font-black uppercase text-slate-400 tracking-widest">專業認證</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-8 items-center">
+                        <div class="flex-1 text-center sm:text-left">
+                            <h3 class="text-xl font-bold text-slate-800 mb-2">Associate Android Developer</h3>
+                            <p class="text-slate-600 font-bold mb-1">Google 官方認證</p>
+                            <p class="text-slate-500 text-sm">2019 年 認證</p>
+                        </div>
+                        <div class="relative flex-shrink-0 w-32 sm:w-40 aspect-[4/3] rounded-2xl border-4 border-white shadow-xl group-hover:rotate-2 group-hover:scale-110 transition-all duration-500 overflow-hidden">
+                            <img src="assets/certifications/google-aad-cert.png" alt="Google AAD" class="w-full h-full object-cover">
+                            <a href="assets/certifications/google-aad-cert.png" target="_blank" class="absolute inset-0 bg-blue-600/0 group-hover:bg-blue-600/20 flex items-center justify-center transition-all duration-300">
+                                <i data-lucide="external-link" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition-all"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Co-creation Credits -->
+        <section class="mb-24">
+            <div class="bg-slate-900/5 backdrop-blur-sm border border-slate-200/50 rounded-3xl p-8 flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="flex items-center gap-6">
+                    <div class="flex -space-x-3">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full border-4 border-white flex items-center justify-center text-white shadow-lg">
+                            <i data-lucide="bot" class="w-6 h-6"></i>
+                        </div>
+                        <div class="w-12 h-12 bg-purple-600 rounded-full border-4 border-white flex items-center justify-center text-white shadow-lg">
+                            <i data-lucide="zap" class="w-6 h-6"></i>
+                        </div>
+                        <div class="w-12 h-12 bg-slate-800 rounded-full border-4 border-white flex items-center justify-center text-white shadow-lg">
+                            <i data-lucide="terminal" class="w-6 h-6"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-slate-900 font-bold text-lg mb-1">Human-AI Co-creation 實踐</h4>
+                        <p class="text-sm text-slate-500 font-medium">本網站由開發者透過 <strong>Gemini CLI</strong> 指令，協同 <strong>UI/UX Pro Max</strong> 與 <strong>Remotion</strong> 技能組高效自動化建置而成。</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 bg-white rounded-full border border-slate-200 shadow-sm">
+                    <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-slate-400">AI-Powered Engineering</span>
+                </div>
+            </div>
+        </section>
+
+        </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-24 text-center border-t border-slate-800">
+        <p class="text-2xl font-black text-white mb-6 tracking-tighter">感謝您撥冗時間閱讀</p>
+        <p class="max-w-xl mx-auto mb-12 text-sm leading-relaxed px-6 text-slate-400">衷心的祝福：工作愉快，身體健康！<br>面對未來的挑戰，我始終保持全力以赴的信念，致力於將更好的產品帶給使用者。</p>
+        <div class="flex justify-center gap-10 text-sm font-bold">
+            <a href="https://www.linkedin.com/in/neyohsieh" target="_blank" class="text-white hover:text-blue-400 transition-colors flex items-center gap-2"><i data-lucide="linkedin" class="w-4 h-4"></i> LinkedIn</a>
+            <a href="mailto:loverfiend@gmail.com" class="text-white hover:text-blue-400 transition-colors flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i> Email</a>
+        </div>
+        <p class="mt-16 text-[10px] uppercase tracking-[0.2em] font-bold text-slate-600">© 2026 NEYO HSIEH. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+        function updateActiveLink() {
+            let current = '';
+            const scrollPos = window.scrollY || document.documentElement.scrollTop;
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollPos >= (sectionTop - 250)) { current = section.getAttribute('id'); }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                const href = link.getAttribute('href').substring(1);
+                if (href === current) { link.classList.add('active'); }
+            });
+        }
+        window.addEventListener('scroll', updateActiveLink);
+        window.addEventListener('load', updateActiveLink);
+    </script>
+</body>
+</html>
